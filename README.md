@@ -4,6 +4,8 @@
 
 https://stacking-shelf.bmth.dev/
 
+![スタッキングシェルフ収納プランナー](public/ogp.png)
+
 ## License
 
 MIT
