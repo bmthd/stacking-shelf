@@ -7,7 +7,7 @@
     "deploy": "./build.sh && cf deploy public"
   },
   "devDependencies": {
-    "cf": "1.0.0-rc.6"
+    "cf": "1.0.0-rc.7"
   },
   "packageManager": "pnpm@12.18.0"
 }
